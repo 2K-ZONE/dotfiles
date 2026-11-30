@@ -3,7 +3,7 @@
 # Reference: https://starship.rs/config/
 
 "$schema" = "https://starship.rs/config-schema.json"
-format = "$os($username$hostname )$directory($git_branch$git_commit$git_state$git_metrics$git_status) $cmd_duration$java$python$character"
+format = "$os${custom.winlogo}($username$hostname )$directory($git_branch$git_commit$git_state$git_metrics$git_status) $cmd_duration$java$python$character"
 add_newline = false
 palette = "catppuccin_latte"
 scan_timeout = 90
@@ -113,5 +113,15 @@ format = "[$symbol([$version](bold dimmed red) )]($style)"
 [username]
 format = "[$user]($style)"
 
+#[os.symbols]
+#Windows = "\U000F0372 "
+
 [os.symbols]
-Windows = "\U000F0372 "
+Windows = ""                  # os module shows nothing on Windows
+
+[custom.winlogo]
+os = "windows"                # only shown on Windows
+when = true                   # always, without running a command
+symbol = "\U000F0372 "        # or "\U000F05B3 " for the slightly taller logo
+style = "blue"                # any palette name or hex, e.g. "#0078d4"
+format = "[$symbol]($style)"
