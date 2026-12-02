@@ -60,7 +60,8 @@ truncation_symbol = "…/"
 #Developer = "󰲋"
 
 [git_branch]
-format = "( [$branch]($style))"
+format = "( [$symbol$branch]($style))"
+symbol = " "              # nf-oct-git_branch
 style = "italic bright-black"
 ignore_branches = ["HEAD"]
 
