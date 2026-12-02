@@ -52,13 +52,6 @@ style = "sapphire"
 format = "[$path]($style)"
 truncation_symbol = "…/"
 
-#[directory.substitutions]
-#Documents = "󰈙"
-#Downloads = ""
-#Music = "󰝚"
-#Pictures = ""
-#Developer = "󰲋"
-
 [git_branch]
 format = "( [$branch]($style))"
 style = "italic bright-black"
