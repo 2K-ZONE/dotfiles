@@ -51,6 +51,7 @@ style = "yellow"
 style = "sapphire"
 format = "[$path]($style)"
 truncation_symbol = "…/"
+home_symbol = "🏠"
 
 [git_branch]
 format = "( [$branch]($style))"
@@ -90,6 +91,17 @@ diverged      = "⇕⇡${ahead_count}⇣${behind_count}"
 ssh_symbol = "@"
 format = "([$ssh_symbol](bright-black)[$hostname]($style))"
 style = "bold peach"
+
+[directory.substitutions]
+Documents = "📔"
+Downloads = "🛬"
+Music = "🥁"
+Pictures = "📸"
+Videos = "🍿"
+
+
+
+
 
 [os]
 disabled = false
