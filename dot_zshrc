@@ -112,6 +112,25 @@ source $ZSH/oh-my-zsh.sh
 
 # User configuration
 
+# ls: ISO dates, date amber / time grey on the terminal (macOS + Linux).
+# Replaces oh-my-zsh's ls alias; l/la/ll/lsa call this function.
+unalias ls 2>/dev/null
+ls() {
+  local -a cmd
+  if [[ $OSTYPE == darwin* ]]; then
+    cmd=(/bin/ls -D "%Y-%m-%d %H:%M")
+    [[ -t 1 ]] && cmd=(env COLUMNS=$COLUMNS $cmd --color=always -C)
+  else
+    cmd=(${commands[ls]} --time-style=long-iso)
+    [[ -t 1 ]] && cmd=(env COLUMNS=$COLUMNS $cmd --color=always --quoting-style=shell-escape -C)
+  fi
+  if [[ -t 1 ]]; then
+    "${cmd[@]}" "$@" | sed -E $'s/ ([0-9]{4}-[0-9]{2}-[0-9]{2}) ([0-9]{2}:[0-9]{2}) / \e[38;5;214m\\1\e[0m \e[90m\\2\e[0m /'
+  else
+    "${cmd[@]}" "$@"
+  fi
+}
+
 # export MANPATH="/usr/local/man:$MANPATH"
 
 # You may need to manually set your language environment
