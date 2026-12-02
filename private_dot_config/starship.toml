@@ -93,6 +93,8 @@ format = "([$ssh_symbol](bright-black)[$hostname]($style))"
 style = "bold peach"
 
 [directory.substitutions]
+# "OneDrive/Dokumente" = "📁"
+# 'OneDrive\Dokumente' = "📁"
 Documents = "📁"
 Downloads = "📥"
 Music = "🎧"
@@ -104,10 +106,6 @@ Dokumente = "📁"
 Bilder = "📸"
 Musik = "🎧"
 OneDrive = "⛅"
-
-
-
-
 
 [os]
 disabled = false
