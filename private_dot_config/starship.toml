@@ -119,6 +119,7 @@ detect_folders = [ ".venv", "venv" ]
 
 [java]
 format = "[$symbol([$version](bold dimmed red) )]($style)"
+symbol = "\u2615\ufe0f "        # coffee + VS16: colored emoji in VS Code too
 
 [username]
 format = "[$user]($style)"
