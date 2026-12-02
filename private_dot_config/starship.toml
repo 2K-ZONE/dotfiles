@@ -95,7 +95,7 @@ style = "bold peach"
 [directory.substitutions]
 Documents = "📁"
 Downloads = "📥"
-Music = "🥁"
+Music = "🎧"
 Pictures = "📸"
 Videos = "🍿"
 Movies = "🍿"
