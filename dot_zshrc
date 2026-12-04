@@ -107,6 +107,7 @@ plugins=(git
 	 zsh-autosuggestions
 	 ssh-agent
 	 sudo
+	 chezmoi
 	 zsh-syntax-highlighting
 	 zellij
 )
@@ -191,4 +192,4 @@ alias ip="ip -c"
 
 # ---- DOTFILES (chezmoi) ----
 # Source repo: ~/.local/share/chezmoi (plain git repo, `chezmoi cd` to work in it)
-(( $+commands[chezmoi] )) && source <(chezmoi completion zsh)
+# Completion comes from the omz `chezmoi` plugin (cached, regenerated in background).
