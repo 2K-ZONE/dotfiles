@@ -108,6 +108,7 @@ plugins=(git
 	 ssh-agent
 	 sudo
 	 zsh-syntax-highlighting
+	 zellij
 )
 
 source $ZSH/oh-my-zsh.sh
