@@ -21,6 +21,8 @@ zstyle ':omz:update' mode auto
 
 typeset -gA ZSH_HIGHLIGHT_STYLES
 ZSH_HIGHLIGHT_STYLES[path]='none'
+ZSH_HIGHLIGHT_STYLES[autodirectory]='fg=green'
+ZSH_HIGHLIGHT_STYLES[precommand]='fg=green'
 
 # Weekly release check at shell start, like omz auto update.
 # mode: prompt = ask before updating, auto = update without asking, disabled = no check
