@@ -176,6 +176,13 @@ zstyle ':dotfiles-update' mode prompt
 zstyle ':dotfiles-update' frequency 7
 source ${HOME}/.config/zsh/dotfiles-update.zsh
 
+# ---- OMZ CUSTOM PLUGIN UPDATES ----
+# Weekly git pull of $ZSH_CUSTOM plugins/themes (omz core updates itself),
+# mode: prompt | auto | disabled
+zstyle ':omz-custom-update' mode prompt
+zstyle ':omz-custom-update' frequency 7
+source ${HOME}/.config/zsh/omz-custom-update.zsh
+
 # ---- STARSHIP PROMPT ----
 # Initialize Starship
 STARSHIP_CONFIG=${HOME}/.config/starship.toml
